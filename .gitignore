@@ -1,0 +1,27 @@
+# Build artifacts & archives
+*.zip
+*.tar.gz
+*.tgz
+
+# Credentials, certificates, keys & environment files (NEVER commit)
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+.env
+.env.*
+
+# Dependencies
+node_modules/
+vendor/
+
+# IDE, OS & local logs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log

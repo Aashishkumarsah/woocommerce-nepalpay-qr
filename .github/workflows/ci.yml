@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  php-tests:
+    name: PHP ${{ matrix.php-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php-version: [ '7.4', '8.3' ]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php-version }}
+          extensions: openssl, sodium
+
+      - name: PHP Syntax Lint
+        run: find nepalpay-qr-gateway -name "*.php" -print0 | xargs -0 -n1 php -d error_reporting=32767 -l
+
+      - name: Run PHP Unit Tests
+        run: php -d error_reporting=32767 -d display_errors=1 nepalpay-qr-gateway/tests/php/NepalpayQrTest.php
+
+  node-tests:
+    name: Node.js 20 QR & Frontend Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: JS Syntax Checks
+        run: |
+          node --check nepalpay-qr-gateway/assets/js/nepalpay-qr-checkout.js
+          node --check nepalpay-qr-gateway/assets/js/nepalpay-qr-encoder.js
+          node --check nepalpay-qr-gateway/assets/js/nepalpay-blocks.js
+
+      - name: Run Node Unit Tests
+        run: node --test nepalpay-qr-gateway/tests/node/nepalpay-qr.test.mjs
+
+  package-check:
+    name: Verify Clean Plugin ZIP Packaging
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Production ZIP Without tests/
+        run: |
+          zip -r nepalpay-qr-gateway.zip nepalpay-qr-gateway -x "nepalpay-qr-gateway/tests/*"
+          unzip -l nepalpay-qr-gateway.zip
+          if unzip -l nepalpay-qr-gateway.zip | grep -q "nepalpay-qr-gateway/tests/"; then
+            echo "Error: tests/ must be excluded from production ZIP"
+            exit 1
+          fi
+          unzip -l nepalpay-qr-gateway.zip | grep -q "nepalpay-qr-gateway/LICENSE"

@@ -1,0 +1,643 @@
+.nepalpay-qr-card {
+    max-width: 440px;
+    margin: 24px auto;
+    padding: 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #0f172a;
+}
+
+.nepalpay-qr-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.nepalpay-qr-logo {
+    height: 54px;
+    width: auto;
+    max-width: 190px;
+    object-fit: contain;
+}
+
+.woocommerce-checkout .payment_method_nepalpay_qr > label img,
+.woocommerce-checkout #payment ul.payment_methods li.payment_method_nepalpay_qr img {
+    height: 32px;
+    width: auto;
+    max-height: 36px;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+.nepalpay-qr-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.nepalpay-qr-desc {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #475569;
+}
+
+.nepalpay-qr-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nepalpay-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nepalpay-amount-input {
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.nepalpay-summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #f8fafc;
+}
+
+.nepalpay-qr-meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 16px;
+    padding: 12px;
+    background: #f8fafc;
+    border-radius: 10px;
+}
+
+.nepalpay-meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.nepalpay-meta-item strong,
+.nepalpay-meta-item code {
+    font-size: 14px;
+    color: #0f172a;
+}
+
+.nepalpay-qr-visual {
+    display: flex;
+    justify-content: center;
+    margin: 12px 0 16px;
+}
+
+.nepalpay-qr-box {
+    width: 240px;
+    height: 240px;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nepalpay-qr-box img,
+.nepalpay-qr-box svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.nepalpay-qr-loading {
+    font-size: 13px;
+    color: #64748b;
+    text-align: center;
+}
+
+.nepalpay-status-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.nepalpay-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: currentColor;
+    flex-shrink: 0;
+}
+
+.nepalpay-status-text {
+    flex: 1;
+}
+
+.nepalpay-status-waiting {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.nepalpay-status-entr {
+    background: #fefce8;
+    color: #a16207;
+}
+
+.nepalpay-status-completed {
+    background: #f0fdf4;
+    color: #15803d;
+}
+
+.nepalpay-status-expired,
+.nepalpay-status-failed {
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+.nepalpay-guidance-note {
+    margin: 0 0 14px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #64748b;
+    text-align: center;
+}
+
+.nepalpay-qr-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nepalpay-btn {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+}
+
+.nepalpay-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.nepalpay-btn-primary {
+    background: #1e3a8a;
+    color: #ffffff;
+}
+
+.nepalpay-btn-secondary {
+    background: #0f172a;
+    color: #ffffff;
+}
+
+.nepalpay-btn-ghost {
+    background: #f1f5f9;
+    color: #334155;
+}
+
+.nepalpay-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    background: #ffffff;
+    color: #0f172a;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.nepalpay-btn-outline:hover:not(:disabled) {
+    background: #f8fafc;
+    border-color: #14539e;
+    color: #14539e;
+}
+
+.nepalpay-save-wrap {
+    margin: 0 0 12px;
+    text-align: center;
+}
+
+.nepalpay-save-hint {
+    margin: 6px 0 0;
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: #64748b;
+}
+
+.nepalpay-save-preview {
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px dashed #94a3b8;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.nepalpay-save-preview img {
+    display: block;
+    max-width: 240px;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 6px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.nepalpay-save-preview-note {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.nepalpay-qr-box--checking {
+    opacity: 0.42;
+    transition: opacity 0.2s ease;
+}
+
+.nepalpay-return-hint {
+    margin: 0 0 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #b45309;
+    text-align: center;
+}
+
+.nepalpay-awaiting-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 0 0 18px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid #bfdbfe;
+    background: #eff6ff;
+    color: #1e3a8a;
+}
+
+.nepalpay-awaiting-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-size: 13px;
+    flex: 1 1 260px;
+}
+
+.nepalpay-error-box {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+    font-size: 13px;
+}
+
+.nepalpay-thankyou-box {
+    margin: 18px 0;
+    padding: 16px;
+    border-radius: 10px;
+    border: 1px solid #bbf7d0;
+    background: #f0fdf4;
+}
+
+body.nepalpay-modal-open {
+    overflow: hidden;
+}
+
+@keyframes nepalpayModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+#nepalpay-qr-modal-backdrop {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 999999 !important;
+    background: rgba(15, 23, 42, 0.65) !important;
+    backdrop-filter: blur(3px);
+    display: flex !important;
+    align-items: safe center !important;
+    justify-content: center !important;
+    padding: 16px !important;
+    overflow-y: auto !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-modal-dialog {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 416px !important;
+    max-height: none !important;
+    overflow: visible !important;
+    margin: auto !important;
+    padding: 0 !important;
+    border-radius: 16px !important;
+    background: transparent !important;
+    box-sizing: border-box !important;
+    outline: none !important;
+    animation: nepalpayModalIn 0.18s ease-out;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal {
+    position: relative !important;
+    margin: 0 !important;
+    max-width: none !important;
+    width: 100% !important;
+    padding: 20px 22px 18px !important;
+    border-radius: 16px !important;
+    border: 1px solid #e2e8f0 !important;
+    background: #ffffff !important;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28) !important;
+    box-sizing: border-box !important;
+    color: #0f172a !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal .nepalpay-qr-header {
+    gap: 6px !important;
+    margin: 0 0 12px !important;
+    padding-top: 2px !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal .nepalpay-qr-logo {
+    height: 44px !important;
+    width: auto !important;
+    max-width: 170px !important;
+    display: block !important;
+    margin: 0 auto !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal .nepalpay-qr-title {
+    margin: 0 !important;
+    font-size: 17px !important;
+    line-height: 1.3 !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal .nepalpay-qr-desc {
+    margin: 2px 0 0 !important;
+    font-size: 12.5px !important;
+    line-height: 1.4 !important;
+    color: #475569 !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal .nepalpay-qr-meta {
+    padding: 8px 12px !important;
+    margin: 0 0 10px !important;
+    gap: 8px !important;
+    background: #f8fafc !important;
+    border-radius: 10px !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal .nepalpay-qr-visual {
+    margin: 8px 0 10px !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal .nepalpay-qr-box {
+    width: 224px !important;
+    height: 224px !important;
+    padding: 8px !important;
+    box-sizing: border-box !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    background: #ffffff !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal .nepalpay-status-banner {
+    padding: 8px 12px !important;
+    margin: 0 0 8px !important;
+    font-size: 12.5px !important;
+    line-height: 1.35 !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal .nepalpay-guidance-note {
+    margin: 0 0 10px !important;
+    font-size: 11.5px !important;
+    line-height: 1.4 !important;
+    color: #64748b !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal .nepalpay-qr-actions {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+#nepalpay-qr-modal-backdrop button.nepalpay-btn {
+    border: 0 !important;
+    border-radius: 8px !important;
+    padding: 10px 18px !important;
+    min-height: 0 !important;
+    height: auto !important;
+    width: auto !important;
+    margin: 0 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    line-height: 1.2 !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    box-shadow: none !important;
+    cursor: pointer !important;
+}
+
+#nepalpay-qr-modal-backdrop button.nepalpay-btn-secondary {
+    background: #0f172a !important;
+    color: #ffffff !important;
+}
+
+#nepalpay-qr-modal-backdrop button.nepalpay-btn-ghost {
+    background: #f1f5f9 !important;
+    color: #334155 !important;
+}
+
+#nepalpay-qr-modal-backdrop button.nepalpay-btn-outline {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 1.5px solid #cbd5e1 !important;
+    border-radius: 10px !important;
+    padding: 9px 14px !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-save-wrap {
+    margin: 0 0 10px !important;
+}
+
+#nepalpay-qr-modal-backdrop .nepalpay-save-hint {
+    margin: 5px 0 0 !important;
+    font-size: 11px !important;
+    color: #64748b !important;
+}
+
+#nepalpay-qr-modal-backdrop button.nepalpay-modal-close {
+    position: absolute !important;
+    top: 12px !important;
+    right: 12px !important;
+    left: auto !important;
+    bottom: auto !important;
+    z-index: 3 !important;
+    width: 32px !important;
+    height: 32px !important;
+    min-width: 32px !important;
+    min-height: 32px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 999px !important;
+    box-shadow: none !important;
+    background: #f1f5f9 !important;
+    color: #334155 !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 20px !important;
+    font-weight: 500 !important;
+    line-height: 1 !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    cursor: pointer !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+#nepalpay-qr-modal-backdrop button.nepalpay-modal-close:hover,
+#nepalpay-qr-modal-backdrop button.nepalpay-modal-close:focus-visible {
+    background: #e2e8f0 !important;
+    color: #0f172a !important;
+    outline: 2px solid #1e3a8a !important;
+    outline-offset: 2px !important;
+}
+
+#nepalpay-qr-modal-backdrop button.nepalpay-modal-close:disabled {
+    opacity: 0.45 !important;
+    cursor: not-allowed !important;
+}
+
+#nepalpay-qr-resume-bar {
+    position: fixed !important;
+    left: 50% !important;
+    bottom: 20px !important;
+    transform: translateX(-50%) !important;
+    z-index: 999990 !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    padding: 10px 14px !important;
+    border-radius: 999px !important;
+    background: #0f172a !important;
+    color: #ffffff !important;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.35) !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    font-size: 13px !important;
+    max-width: calc(100vw - 24px) !important;
+    box-sizing: border-box !important;
+}
+
+#nepalpay-qr-resume-bar .nepalpay-resume-text {
+    font-weight: 600 !important;
+    white-space: nowrap !important;
+    color: #ffffff !important;
+}
+
+#nepalpay-qr-resume-bar button.nepalpay-resume-btn {
+    border: 0 !important;
+    border-radius: 999px !important;
+    padding: 7px 14px !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    background: #14539e !important;
+    color: #ffffff !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    line-height: 1.2 !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    cursor: pointer !important;
+    white-space: nowrap !important;
+}
+
+#nepalpay-qr-resume-bar button.nepalpay-resume-btn:hover {
+    background: #1e40af !important;
+}
+
+#nepalpay-qr-resume-bar button.nepalpay-resume-dismiss {
+    border: 0 !important;
+    background: transparent !important;
+    color: #cbd5e1 !important;
+    font-size: 18px !important;
+    line-height: 1 !important;
+    cursor: pointer !important;
+    padding: 2px 6px !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    width: auto !important;
+    box-shadow: none !important;
+}
+
+@media (max-width: 480px) {
+    #nepalpay-qr-modal-backdrop {
+        padding: 10px !important;
+    }
+
+    #nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal {
+        padding: 18px 14px 16px !important;
+    }
+
+    #nepalpay-qr-modal-backdrop .nepalpay-qr-card--modal .nepalpay-qr-box {
+        width: 204px !important;
+        height: 204px !important;
+    }
+
+    #nepalpay-qr-resume-bar {
+        border-radius: 12px !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+    }
+}
